@@ -1,0 +1,27 @@
+program         -> statement_list
+
+statement_list  -> statement*
+
+statement       -> assignment
+                | print_stmt
+                | if_stmt
+
+assignment      -> IDENTIFIER ASSIGN expression
+
+print_stmt      -> CETAK LPAREN expression RPAREN
+
+if_stmt         -> LAMUN LPAREN expression RPAREN LBRACE statement_list RBRACE
+                   SANESNA LBRACE statement_list RBRACE
+
+expression      -> term
+                 | expression PLUS term
+                 | expression MINUS term
+
+term            -> factor
+                 | term MULT factor
+                 | term DIV factor
+
+factor          -> NUMBER
+                 | STRING
+                 | IDENTIFIER
+                 | LPAREN expression RPAREN

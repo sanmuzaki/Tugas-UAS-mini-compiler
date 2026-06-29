@@ -1,0 +1,11 @@
+a = 10
+b = 20
+
+cetak(a+b)
+
+lamun(a<b){
+    cetak("a lebih kecil")
+}
+sanesna{
+    cetak("a lebih besar")
+}
